@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ইতিহাস বিভাগ, চট্টগ্রাম বিশ্ববিদ্যালয় — ৬০তম হীরক জয়ন্তী ও পুনর্মিলনী (১৯৬৬–২০২৬)</title>
+  <meta name="description" content="ইতিহাস বিভাগ, চট্টগ্রাম বিশ্ববিদ্যালয়ের ৬০ বছর পূর্তি (১৯৬৬–২০২৬) হীরক জয়ন্তী ও পুনর্মিলনী — প্রতিষ্ঠার ঐতিহ্য, ৩ডি স্লাইডার, অনলাইন নিবন্ধন ও অ্যাডমিট কার্ড পোর্টাল। Developed by Rasel Kanti Rony.">
+  <meta name="author" content="Rasel Kanti Rony">
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@400;500;600;700;800&family=Noto+Serif+Bengali:wght@600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/a4-print.css">
+</head>
+<body>
+
+  <div id="globalAlertStack" class="position-fixed bottom-0 end-0 p-3" style="z-index: 2600; max-width: 430px;"></div>
+  <canvas id="confettiCanvas"></canvas>
+  <div id="printPortalMount" class="d-none"></div>
+
+  <!-- 1. TOP EXECUTIVE BAR -->
+  <div class="top-dev-bar py-2">
+    <div class="container">
+      <div class="d-flex flex-wrap align-items-center justify-content-between gap-2">
+        <div class="d-flex align-items-center gap-2 small">
+          <span class="badge bg-warning text-dark fw-bold rounded-pill px-2 font-en">1966–2026</span>
+          <span>ইতিহাস বিভাগ, চট্টগ্রাম বিশ্ববিদ্যালয় — হীরক জয়ন্তী ও পুনর্মিলনী (১৯৬৬–২০২৬)</span>
+        </div>
+        <div class="d-flex align-items-center flex-wrap gap-2">
+          <a href="https://raselkantirony-coder.github.io/my-portfolio/" target="_blank" rel="noopener noreferrer" class="dev-credit-pill">
+            <span class="dev-pulse-dot"></span>
+            <span>Developed by <strong>Rasel Kanti Rony</strong></span>
+            <i class="bi bi-box-arrow-up-right small"></i>
+          </a>
+          <a href="admin/login.php" class="btn btn-sm btn-outline-warning rounded-pill px-3 py-1 fw-semibold">
+            <i class="bi bi-shield-lock-fill me-1"></i>Admin Login
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Notice Ticker -->
+  <div class="notice-ticker-wrap">
+    <div class="notice-ticker-track">
+      <span><i class="bi bi-gem text-warning me-2"></i>ইতিহাস বিভাগ, চট্টগ্রাম বিশ্ববিদ্যালয়ের ৬০ বছর পূর্তি — হীরক জয়ন্তী ও পুনর্মিলনী (১৯৬৬–২০২৬)</span>
+      <span><i class="bi bi-calendar-event-fill text-warning me-2"></i>মূল অনুষ্ঠান: ২৯ জানুয়ারি ২০২৭ (উদ্বোধন সকাল ৯:০০টা) | নিবন্ধনের শেষ সময়: ২২ জানুয়ারি ২০২৭ রাত ১১:৫৯</span>
+      <span><i class="bi bi-phone-fill text-warning me-2"></i>একটি মোবাইল নাম্বার দিয়ে শুধুমাত্র একটি নিবন্ধন করা যাবে — বিকাশ পেমেন্টের Reference ঘরে সেই মোবাইল নাম্বারটি দিন</span>
+      <span><i class="bi bi-person-vcard-fill text-warning me-2"></i>অ্যাডমিন পেমেন্ট যাচাই করলেই আপনার মোবাইল নাম্বার ও TrxID দিয়ে লগইন করে অফিশিয়াল A4 অ্যাডমিট কার্ড ডাউনলোড করুন</span>
+      <span><i class="bi bi-gem text-warning me-2"></i>ইতিহাস বিভাগ, চট্টগ্রাম বিশ্ববিদ্যালয়ের ৬০ বছর পূর্তি — হীরক জয়ন্তী ও পুনর্মিলনী (১৯৬৬–২০২৬)</span>
+      <span><i class="bi bi-calendar-event-fill text-warning me-2"></i>মূল অনুষ্ঠান: ২৯ জানুয়ারি ২০২৭ (উদ্বোধন সকাল ৯:০০টা) | নিবন্ধনের শেষ সময়: ২২ জানুয়ারি ২০২৭ রাত ১১:৫৯</span>
+    </div>
+  </div>
+
+  <!-- 2. STICKY NAVBAR -->
+  <nav id="mainNavbar" class="navbar navbar-expand-lg sticky-top his-navbar py-2">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#top">
+        <span class="his-logo-box"><img src="assets/images/history-jubilee-logo.png" alt="ইতিহাস বিভাগ, চট্টগ্রাম বিশ্ববিদ্যালয় লোগো"></span>
+        <div>
+          <div class="fw-bold lh-1" style="font-size:1.2rem; color:#001848;">ইতিহাস বিভাগ, চবি</div>
+          <div class="small fw-bold" style="font-size:0.82rem; color:#8b1822;">৬০তম হীরক জয়ন্তী ও পুনর্মিলনী (১৯৬৬–২০২৬)</div>
+        </div>
+      </a>
+
+      <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#hisNavMenu" aria-controls="hisNavMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="hisNavMenu">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-1">
+          <li class="nav-item"><a class="nav-link active" href="#top">হোম</a></li>
+          <li class="nav-item"><a class="nav-link" href="#cinemaCarouselSection">ঐতিহ্য স্লাইডার</a></li>
+          <li class="nav-item"><a class="nav-link" href="#plansSection">নিবন্ধন ফি</a></li>
+          <li class="nav-item"><a class="nav-link" href="#scheduleSection">অনুষ্ঠানক্রম</a></li>
+          <li class="nav-item"><a class="nav-link" href="#heritageSection">৬০ বছরের ইতিহাস</a></li>
+          <li class="nav-item"><a class="nav-link" href="#registerSection">অনলাইন নিবন্ধন</a></li>
+        </ul>
+
+        <div class="d-flex flex-wrap align-items-center gap-2">
+          <button type="button" class="btn btn-outline-primary fw-bold rounded-3 px-3" data-bs-toggle="modal" data-bs-target="#statusLookupModal">
+            <i class="bi bi-person-vcard-fill me-1"></i>অ্যাডমিট কার্ড লগইন
+          </button>
+          <a href="#registerSection" class="btn btn-his-maroon px-3 py-2">
+            <i class="bi bi-pencil-square me-1"></i>নিবন্ধন করুন
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 3. REGAL HERITAGE HERO -->
+  <section id="top" class="hero-section py-5">
+    <canvas id="diamondCanvas"></canvas>
+    <div class="container hero-content py-2 py-lg-4">
+      <div class="row align-items-center g-4 g-lg-5">
+        <div class="col-lg-7" data-aos="fade-right">
+          <div class="hero-badge mb-3">
+            <i class="bi bi-gem text-warning"></i>
+            <span>ইতিহাস বিভাগ, চট্টগ্রাম বিশ্ববিদ্যালয় • ১৯৬৬ — ২০২৬ (৬০ বছর পূর্তি)</span>
+          </div>
+          <h1 class="hero-title mb-3">
+            <span class="text-gold-gradient">হীরক জয়ন্তী ও পুনর্মিলনী ২০২৬</span><br>
+            <span>৬০ বছরের ইতিহাস, স্মৃতি ও মিলনমেলা</span>
+          </h1>
+          <p class="hero-subtitle mb-4">
+            ইতিহাস বিভাগের শুরু থেকে ৬০ তম ব্যাচের প্রাক্তন ও বর্তমান শিক্ষার্থী, সম্মানিত শিক্ষক ও কর্মকর্তাবৃন্দকে হীরক জয়ন্তী ও পুনর্মিলনী উৎসবে আন্তরিক স্বাগতম। মাত্র ১ মিনিটে অনলাইন ফর্ম পূরণ ও বিকাশ মার্চেন্ট বা UCB ব্যাংকে ফি জমা দিয়ে আপনার অংশগ্রহণ নিশ্চিত করুন।
+          </p>
+
+          <div class="mb-4">
+            <div class="live-counter-strip">
+              <div class="d-flex align-items-center justify-content-center rounded-circle bg-warning bg-opacity-25 text-warning" style="width:50px;height:50px;">
+                <i class="bi bi-people-fill fs-3"></i>
+              </div>
+              <div>
+                <div class="small text-white-50 fw-semibold">মোট নিবন্ধিত অংশগ্রহণকারী (লাইভ)</div>
+                <div class="d-flex align-items-baseline gap-2">
+                  <span id="liveTotalRegistrations" class="live-counter-num" data-current-val="0">০</span>
+                  <span class="small text-warning fw-bold">জন নিবন্ধিত</span>
+                </div>
+              </div>
+              <span id="heroRegStatusBadge" class="badge bg-success rounded-pill px-3 py-2 ms-1">
+                <i class="bi bi-broadcast me-1"></i>নিবন্ধন চলছে
+              </span>
+            </div>
+          </div>
+
+          <div class="d-flex flex-wrap gap-3 mb-4">
+            <a href="#registerSection" class="btn btn-his-gold btn-lg">
+              <i class="bi bi-rocket-takeoff-fill me-2"></i>এখনই নিবন্ধন করুন
+            </a>
+            <button type="button" class="btn btn-glass btn-lg" data-bs-toggle="modal" data-bs-target="#statusLookupModal">
+              <i class="bi bi-person-vcard-fill me-2"></i>অ্যাডমিট কার্ড বের করুন
+            </button>
+          </div>
+
+          <div class="d-flex flex-wrap gap-3 small text-white-50">
+            <span><i class="bi bi-calendar-check-fill text-warning me-1"></i>মূল অনুষ্ঠান: ২৯ জানুয়ারি ২০২৭</span>
+            <span><i class="bi bi-clock-fill text-warning me-1"></i>নিবন্ধন শেষ: ২২ জানুয়ারি রাত ১১:৫৯</span>
+            <span><i class="bi bi-bank2 text-warning me-1"></i>bKash Merchant &amp; UCB Bank</span>
+          </div>
+        </div>
+
+        <div class="col-lg-5" data-aos="fade-left">
+          <div class="hero-crest-showcase">
+            <div class="hero-crest-aura">
+              <img src="assets/images/history-jubilee-logo.png" alt="ইতিহাস বিভাগ, চট্টগ্রাম বিশ্ববিদ্যালয় — ৬০ হীরক জয়ন্তী ও পুনর্মিলনী" class="hero-crest-img">
+            </div>
+
+            <div class="text-center mb-3">
+              <div id="countdownTitleText" class="fw-bold text-warning fs-5">নিবন্ধন শেষ হতে বাকি</div>
+              <div class="small text-white-50">মূল অনুষ্ঠান: ২৯ জানুয়ারি ২০২৭ • নিবন্ধন শেষ: ২২ জানুয়ারি রাত ১১:৫৯</div>
+            </div>
+
+            <div class="row g-2 w-100 mb-3">
+              <div class="col-3"><div class="countdown-box"><div id="cdDays" class="countdown-num">০০</div><div class="countdown-lbl">দিন</div></div></div>
+              <div class="col-3"><div class="countdown-box"><div id="cdHours" class="countdown-num">০০</div><div class="countdown-lbl">ঘণ্টা</div></div></div>
+              <div class="col-3"><div class="countdown-box"><div id="cdMinutes" class="countdown-num">০০</div><div class="countdown-lbl">মিনিট</div></div></div>
+              <div class="col-3"><div class="countdown-box"><div id="cdSeconds" class="countdown-num">০০</div><div class="countdown-lbl">সেকেন্ড</div></div></div>
+            </div>
+
+            <div class="w-100 p-2 px-3 rounded-3 bg-white bg-opacity-10 border border-white border-opacity-25 d-flex align-items-center justify-content-between gap-2">
+              <div class="small text-white-50">ইতিমধ্যে নিবন্ধিত? <strong class="text-white">অ্যাডমিট কার্ড</strong></div>
+              <button type="button" class="btn btn-sm btn-warning fw-bold rounded-3 px-3" data-bs-toggle="modal" data-bs-target="#statusLookupModal">লগইন করুন</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. CINEMATIC KEN BURNS & 3D COVERFLOW HERITAGE SLIDER (14 REAL HD PHOTOS) -->
+  <section id="cinemaCarouselSection" class="cinema-showcase-section py-5">
+    <div class="container">
+      <div class="text-center mb-4" data-aos="fade-up">
+        <span class="hero-badge mb-2"><i class="bi bi-film text-warning"></i> ১৯৬৬ — ২০২৬ • দুর্লভ আর্কাইভ ও ক্যাম্পাস গ্যালারি</span>
+        <h2 class="fw-bold text-gold-gradient mb-2" style="font-size:clamp(1.85rem,3.4vw,2.85rem);">
+          চট্টগ্রাম বিশ্ববিদ্যালয় ও ইতিহাস বিভাগের ৬০ বছরের দৃশ্যকাব্য
+        </h2>
+        <p class="text-white-50 mb-0">১৯৬৬ সালের মূল মাস্টারপ্ল্যান, ১৯৭০ আর্কাইভ, কলা অনুষদ, চবি জাদুঘর, শাটল ট্রেন ও সবুজ ক্যাম্পাসের ১৪টি ফুল-এইচডি আলোকচিত্র</p>
+      </div>
+
+      <div class="d-flex flex-wrap align-items-center justify-content-between gap-3 mb-4" data-aos="fade-up">
+        <div class="d-flex flex-wrap gap-2">
+          <button type="button" class="carousel-filter-btn active" data-carousel-filter="all">সকল ঐতিহ্য (১৪)</button>
+          <button type="button" class="carousel-filter-btn" data-carousel-filter="archive">১৯৬৬–৭০ আর্কাইভ</button>
+          <button type="button" class="carousel-filter-btn" data-carousel-filter="arts-museum">কলা অনুষদ ও জাদুঘর</button>
+          <button type="button" class="carousel-filter-btn" data-carousel-filter="campus">শাটল, হল ও ক্যাম্পাস</button>
+        </div>
+        <div class="carousel-mode-toggle">
+          <button type="button" class="carousel-mode-btn active" data-carousel-mode="cinema"><i class="bi bi-display me-1"></i>সিনেমা স্লাইডার</button>
+          <button type="button" class="carousel-mode-btn" data-carousel-mode="coverflow"><i class="bi bi-layers-fill me-1"></i>৩ডি কভারফ্লো</button>
+        </div>
+      </div>
+
+      <div id="heritageMainSwiper" class="swiper heritage-main-swiper" data-aos="fade-up">
+        <div id="heritageSwiperWrapper" class="swiper-wrapper"></div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+      </div>
+
+      <div id="heritageThumbsStrip" class="heritage-thumbs-strip mt-2" data-aos="fade-up"></div>
+    </div>
+  </section>
+
+  <!-- 5. REGISTRATION FEE CARDS -->
+  <section id="plansSection" class="py-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4" data-aos="fade-up" data-aos-delay="0">
+          <div class="plan-card featured h-100 p-4 d-flex flex-column">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <span class="badge rounded-pill px-3 py-2 text-white" style="background:#00235c;">প্রাক্তন শিক্ষার্থী</span>
+              <i class="bi bi-mortarboard-fill fs-3" style="color:#c8962e;"></i>
+            </div>
+            <h4 class="fw-bold mb-1" style="color:#001848;">প্রাক্তন শিক্ষার্থী (Alumni)</h4>
+            <p class="text-muted small mb-3">ইতিহাস বিভাগের দেশ ও বিদেশের সকল ব্যাচের প্রাক্তন শিক্ষার্থীদের জন্য</p>
+            <div class="plan-price mb-3">৳ ১,০০০ <span class="fs-6 text-muted fw-normal">/ জন</span></div>
+            <ul class="list-unstyled d-flex flex-column gap-2 mb-4 flex-grow-1">
+              <li><i class="bi bi-check-circle-fill text-success me-2"></i>হীরক জয়ন্তী সুভ্যেনিয়র ব্যাগ</li>
+              <li><i class="bi bi-check-circle-fill text-success me-2"></i>সকালের নাস্তা, দুপুরের খাবার ও স্ন্যাকস কুপন</li>
+              <li><i class="bi bi-check-circle-fill text-success me-2"></i>আনন্দ র‍্যালি, স্মৃতিচারণ ও সাংস্কৃতিক সন্ধ্যা এন্ট্রি</li>
+            </ul>
+            <a href="#registerSection" class="btn btn-his-royal w-100 py-2 text-center" data-select-plan="alumni">
+              অ্যালামনাই হিসেবে নিবন্ধন করুন <i class="bi bi-arrow-right ms-1"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="col-lg-4" data-aos="fade-up" data-aos-delay="90">
+          <div class="plan-card h-100 p-4 d-flex flex-column">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <span class="badge bg-success rounded-pill px-3 py-2">বর্তমান শিক্ষার্থী</span>
+              <i class="bi bi-backpack2-fill fs-3 text-success"></i>
+            </div>
+            <h4 class="fw-bold mb-3" style="color:#001848;">বর্তমান শিক্ষার্থী (Current Students)</h4>
+            <div class="plan-price mb-3">৳ ৫০০ <span class="fs-6 text-muted fw-normal">/ জন</span></div>
+            <ul class="list-unstyled d-flex flex-column gap-2 mb-4 flex-grow-1">
+              <li><i class="bi bi-check-circle-fill text-success me-2"></i>সকালের নাস্তা ও দুপুরের খাবার কুপন</li>
+              <li><i class="bi bi-check-circle-fill text-success me-2"></i>আনন্দ র‍্যালি ও কনসার্ট প্রবেশাধিকার</li>
+            </ul>
+            <a href="#registerSection" class="btn btn-outline-primary fw-bold w-100 py-2 rounded-3 text-center" data-select-plan="student">
+              শিক্ষার্থী হিসেবে নিবন্ধন করুন <i class="bi bi-arrow-right ms-1"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="col-lg-4" data-aos="fade-up" data-aos-delay="180">
+          <div class="plan-card h-100 p-4 d-flex flex-column">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <span class="badge rounded-pill px-3 py-2 text-white" style="background:#8b1822;">সম্মানিত সদস্য</span>
+              <i class="bi bi-award-fill fs-3" style="color:#8b1822;"></i>
+            </div>
+            <h4 class="fw-bold mb-1" style="color:#001848;">শিক্ষক ও কর্মকর্তা (Faculty)</h4>
+            <p class="text-muted small mb-3">ইতিহাস বিভাগের সম্মানিত শিক্ষকমণ্ডলী ও কর্মকর্তাবৃন্দের জন্য</p>
+            <div class="plan-price mb-3">৳ ১,০০০ <span class="fs-6 text-muted fw-normal">/ জন</span></div>
+            <ul class="list-unstyled d-flex flex-column gap-2 mb-4 flex-grow-1">
+              <li><i class="bi bi-check-circle-fill text-success me-2"></i>নাস্তা ও দুপুরের খাবার কুপন</li>
+              <li><i class="bi bi-check-circle-fill text-success me-2"></i>আলোচনা সভা ও সাংস্কৃতিক অনুষ্ঠান সংরক্ষিত আসন</li>
+            </ul>
+            <a href="#registerSection" class="btn btn-outline-primary fw-bold w-100 py-2 rounded-3 text-center" data-select-plan="faculty">
+              শিক্ষক/কর্মকর্তা নিবন্ধন <i class="bi bi-arrow-right ms-1"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-4 p-3 p-md-4 rounded-4 bg-white border shadow-sm d-flex flex-wrap align-items-center justify-content-between gap-3" data-aos="fade-up">
+        <div class="d-flex align-items-center gap-3">
+          <span class="d-inline-flex align-items-center justify-content-center rounded-3 text-warning" style="width:48px;height:48px;background:#001848;"><i class="bi bi-hearts fs-4"></i></span>
+          <div>
+            <h5 class="fw-bold mb-0" style="color:#001848;">পরিবার নিয়ে অংশগ্রহণের ফি</h5>
+            <div class="small text-secondary">নিবন্ধন ফর্মে আপনার স্পাউস ও সন্তানদের তথ্য সহজেই যুক্ত করতে পারবেন</div>
+          </div>
+        </div>
+        <div class="d-flex flex-wrap gap-2">
+          <span class="badge rounded-pill fs-6 px-3 py-2 text-white" style="background:#003974;">স্পাউস: ৳ ১,০০০</span>
+          <span class="badge rounded-pill fs-6 px-3 py-2 text-white" style="background:#8b1822;">সন্তান (প্রতিজন): ৳ ৫০০</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. EVENT SCHEDULE (29 JANUARY 2027) -->
+  <section id="scheduleSection" class="py-5 bg-white border-top border-bottom">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <span class="section-kicker mb-2"><i class="bi bi-calendar2-week-fill"></i> অনুষ্ঠানক্রম</span>
+        <h2 class="section-title mb-2">হীরক জয়ন্তী ও পুনর্মিলনী অনুষ্ঠানক্রম</h2>
+        <p class="text-secondary fs-5">২৯ জানুয়ারি ২০২৭ • দিনব্যাপী বর্ণাঢ্য আয়োজন</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4" data-aos="fade-up"><div class="schedule-item h-100 d-flex gap-3 align-items-start"><div class="schedule-num" style="background:linear-gradient(135deg,#001848,#003974);">০১</div><div><span class="badge bg-primary-subtle text-primary mb-1">সকাল ৯:০০টা</span><h5 class="fw-bold mb-1">শুভ উদ্বোধন</h5><p class="text-secondary mb-0">বেলুন ও পায়রা উড়িয়ে এবং জাতীয় সংগীত পরিবেশনের মাধ্যমে হীরক জয়ন্তীর আনুষ্ঠানিক উদ্বোধন।</p></div></div></div>
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="60"><div class="schedule-item h-100 d-flex gap-3 align-items-start"><div class="schedule-num" style="background:linear-gradient(135deg,#004890,#0ea5e9);">০২</div><div><span class="badge bg-info-subtle text-info-emphasis mb-1">উদ্বোধন পরবর্তী</span><h5 class="fw-bold mb-1">আনন্দ র‍্যালি</h5><p class="text-secondary mb-0">অনুষ্ঠানস্থল হতে শহীদ মিনার হয়ে জারুলতলা, আর্টস ফ্যাকাল্টি হয়ে আবার ভেন্যুতে।</p></div></div></div>
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="120"><div class="schedule-item h-100 d-flex gap-3 align-items-start"><div class="schedule-num" style="background:linear-gradient(135deg,#c8962e,#946812);">০৩</div><div><span class="badge bg-warning-subtle text-warning-emphasis mb-1">সকাল ১০:০০টা</span><h5 class="fw-bold mb-1">কেক কাটা</h5><p class="text-secondary mb-0">অনুষ্ঠানস্থলে ইতিহাস বিভাগের ৬০ বছর পূর্তি উপলক্ষে বিশেষ হীরক জয়ন্তী কেক কাটা উৎসব।</p></div></div></div>
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="180"><div class="schedule-item h-100 d-flex gap-3 align-items-start"><div class="schedule-num" style="background:linear-gradient(135deg,#002c6a,#005ca9);">০৪</div><div><span class="badge bg-primary-subtle text-primary mb-1">সকাল ১১:০০টা – দুপুর ১২:৩০টা</span><h5 class="fw-bold mb-1">আলোচনা সভা</h5><p class="text-secondary mb-0">বিশিষ্ট ইতিহাসবিদ, শিক্ষকমণ্ডলী ও প্রাক্তন শিক্ষার্থীদের অংশগ্রহণে মূল আলোচনা সভা।</p></div></div></div>
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="240"><div class="schedule-item h-100 d-flex gap-3 align-items-start"><div class="schedule-num" style="background:linear-gradient(135deg,#8b1822,#b01e2b);">০৫</div><div><span class="badge bg-danger-subtle text-danger mb-1">দুপুর ১২:৩০টা – দুপুর ২:০০টা</span><h5 class="fw-bold mb-1">স্মৃতিচারণ</h5><p class="text-secondary mb-0">১ম থেকে ৬৩তম ব্যাচের শিক্ষার্থীদের শাটল ট্রেন, হল ও ইতিহাস বিভাগের আবেগঘন স্মৃতিচারণ।</p></div></div></div>
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300"><div class="schedule-item h-100 d-flex gap-3 align-items-start"><div class="schedule-num" style="background:linear-gradient(135deg,#001033,#8b1822);">০৬</div><div><span class="badge bg-danger-subtle text-danger mb-1">বিকাল ৪:০০টা</span><h5 class="fw-bold mb-1">সাংস্কৃতিক অনুষ্ঠান</h5><p class="text-secondary mb-0">কেন্দ্রীয় খেলার মাঠ, চট্টগ্রাম বিশ্ববিদ্যালয়ে জমকালো লাইভ কনসার্ট ও সাংস্কৃতিক সন্ধ্যা।</p></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. SIX DECADES OF HISTORY (1966–2026) + REAL FOUNDERS -->
+  <section id="heritageSection" class="heritage-section py-5">
+    <div class="container">
+      <div class="text-center mb-4" data-aos="fade-up">
+        <span class="hero-badge mb-2"><i class="bi bi-bank text-warning"></i> প্রতিষ্ঠা, বিকাশ ও ছয় দশকের ইতিহাস (১৯৬৬–২০২৬)</span>
+        <h2 class="fw-bold text-gold-gradient mb-2" style="font-size:clamp(1.9rem,3.5vw,2.9rem);">
+          চট্টগ্রাম বিশ্ববিদ্যালয়ের ইতিহাস বিভাগ: ৬০ বছরের ঐতিহ্য
+        </h2>
+        <p class="fs-5 text-white-50 mx-auto" style="max-width:780px;">
+          ১৮ নভেম্বর ১৯৬৬ সালে বিশ্ববিদ্যালয়ের আনুষ্ঠানিক উদ্বোধন ও ২৮ নভেম্বর ১৯৬৬ সালে যে চারটি প্রতিষ্ঠাতা বিভাগ (বাংলা, ইংরেজি, ইতিহাস ও অর্থনীতি) নিয়ে একাডেমিক যাত্রা শুরু হয়েছিল, ইতিহাস বিভাগ তার অন্যতম।
+        </p>
+      </div>
+
+      <div class="row g-4 mb-5" data-aos="fade-up">
+        <div class="col-md-4">
+          <div class="founder-card">
+            <div class="founder-img-wrap" style="cursor:pointer;" data-gallery-src="assets/images/founders/prof-ar-mallick.jpg" data-gallery-title="অধ্যাপক ড. এ. আর. মল্লিক" data-gallery-desc="চট্টগ্রাম বিশ্ববিদ্যালয়ের প্রথম উপাচার্য (১৯৬৬–১৯৭২) ও প্রখ্যাত ইতিহাসবিদ।">
+              <img src="assets/images/founders/prof-ar-mallick.jpg" alt="অধ্যাপক ড. এ. আর. মল্লিক">
+            </div>
+            <div class="p-3">
+              <span class="badge bg-warning text-dark mb-1">প্রথম উপাচার্য (১৯৬৬–১৯৭২)</span>
+              <h5 class="fw-bold text-white mb-1">অধ্যাপক ড. এ. আর. মল্লিক</h5>
+              <p class="small text-white-50 mb-0">চট্টগ্রাম বিশ্ববিদ্যালয়ের প্রতিষ্ঠাতা উপাচার্য ও খ্যাতিমান ইতিহাসবিদ। ৩ ডিসেম্বর ১৯৬৫ প্রকল্প পরিচালক এবং ৯ অক্টোবর ১৯৬৬ প্রথম উপাচার্য নিযুক্ত হন।</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="founder-card">
+            <div class="founder-img-wrap" style="cursor:pointer;" data-gallery-src="assets/images/founders/prof-abdul-karim.jpg" data-gallery-title="অধ্যাপক ড. আবদুল করিম" data-gallery-desc="ইতিহাস বিভাগের প্রতিষ্ঠাকালীন প্রধান, প্রথম রিডার ও চবির ৫ম উপাচার্য।">
+              <img src="assets/images/founders/prof-abdul-karim.jpg" alt="অধ্যাপক ড. আবদুল করিম">
+            </div>
+            <div class="p-3">
+              <span class="badge bg-warning text-dark mb-1">প্রতিষ্ঠাতা বিভাগীয় প্রধান (১৯৬৬)</span>
+              <h5 class="fw-bold text-white mb-1">অধ্যাপক ড. আবদুল করিম</h5>
+              <p class="small text-white-50 mb-0">ইতিহাস বিভাগের প্রথম রিডার ও প্রতিষ্ঠাতা প্রধান। মধ্যযুগীয় বাংলার ইতিহাস, মুদ্রাতত্ত্ব, শিলালিপি গবেষণা ও চবি জাদুঘর প্রতিষ্ঠার প্রধান স্থপতি।</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="founder-card">
+            <div class="founder-img-wrap" style="cursor:pointer;" data-gallery-src="assets/images/founders/prof-abul-fazal.jpg" data-gallery-title="অধ্যাপক আবুল ফজল" data-gallery-desc="চট্টগ্রাম বিশ্ববিদ্যালয়ের ৪র্থ উপাচার্য (১৯৭৩–১৯৭৫) ও চবি জাদুঘরের আনুষ্ঠানিক উদ্বোধক।">
+              <img src="assets/images/founders/prof-abul-fazal.jpg" alt="অধ্যাপক আবুল ফজল">
+            </div>
+            <div class="p-3">
+              <span class="badge bg-warning text-dark mb-1">সাবেক উপাচার্য (১৯৭৩–১৯৭৫)</span>
+              <h5 class="fw-bold text-white mb-1">অধ্যাপক আবুল ফজল</h5>
+              <p class="small text-white-50 mb-0">প্রখ্যাত সাহিত্যিক, মুক্তবুদ্ধি আন্দোলনের পুরোধা ও চবির ৪র্থ উপাচার্য। ১৪ জুন ১৯৭৩ তাঁর হাত ধরেই চট্টগ্রাম বিশ্ববিদ্যালয় জাদুঘরের আনুষ্ঠানিক যাত্রা শুরু হয়।</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <ul class="nav nav-pills heritage-tabs justify-content-center gap-2 mb-4" role="tablist" data-aos="fade-up">
+        <li class="nav-item"><button class="nav-link active" data-bs-toggle="pill" data-bs-target="#tabHeritageTimeline" type="button"><i class="bi bi-clock-history me-1"></i>প্রতিষ্ঠার পটভূমি (১৯৬১–৬৬)</button></li>
+        <li class="nav-item"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#tabHeritageMuseum" type="button"><i class="bi bi-gem me-1"></i>বিভাগের জন্ম ও চবি জাদুঘর</button></li>
+        <li class="nav-item"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#tabHeritageAcademic" type="button"><i class="bi bi-mortarboard-fill me-1"></i>সম্প্রসারণ (১৯৬৬–৭৪) ও স্মারকগ্রন্থ</button></li>
+      </ul>
+
+      <div class="tab-content" data-aos="fade-up">
+        <div class="tab-pane fade show active" id="tabHeritageTimeline">
+          <div class="heritage-glass-box">
+            <div class="row g-3">
+              <div class="col-md-6 col-lg-4"><div class="timeline-item-box"><div class="badge bg-warning text-dark mb-1">১৯৬১</div><h6 class="fw-bold text-white mb-1">চট্টগ্রাম বিশ্ববিদ্যালয় আন্দোলন পরিষদ</h6><p class="small text-white-50 mb-0">সমাজসেবক বাদশা মিয়া চৌধুরীকে সভাপতি এবং চট্টগ্রাম সিটি কলেজের অধ্যাপক আহমদ হোসেনকে আহ্বায়ক করে আন্দোলন পরিষদ গঠিত হয়।</p></div></div>
+              <div class="col-md-6 col-lg-4"><div class="timeline-item-box"><div class="badge bg-warning text-dark mb-1">১৯৬২</div><h6 class="fw-bold text-white mb-1">প্রাথমিক পরিকল্পনা ও স্থান নির্বাচন</h6><p class="small text-white-50 mb-0">শিক্ষা-সংশ্লিষ্ট কর্মকর্তারা প্রাথমিক পরিকল্পনা তৈরি করেন। স্থান নির্বাচনের আন্দোলনে ড. মুহম্মদ শহীদুল্লাহ ও ড. মুহম্মদ এনামুল হক ভূমিকা রাখেন।</p></div></div>
+              <div class="col-md-6 col-lg-4"><div class="timeline-item-box"><div class="badge bg-warning text-dark mb-1">২৯ আগস্ট ১৯৬৪</div><h6 class="fw-bold text-white mb-1">ভিত্তিপ্রস্তর স্থাপন</h6><p class="small text-white-50 mb-0">হাটহাজারীর মনোরম সবুজ পাহাড়ি প্রাঙ্গণে চট্টগ্রাম বিশ্ববিদ্যালয়ের ভিত্তিপ্রস্তর স্থাপন করা হয়।</p></div></div>
+              <div class="col-md-6 col-lg-4"><div class="timeline-item-box"><div class="badge bg-warning text-dark mb-1">৩ ডিসেম্বর ১৯৬৫</div><h6 class="fw-bold text-white mb-1">প্রকল্প পরিচালক নিয়োগ</h6><p class="small text-white-50 mb-0">প্রখ্যাত ইতিহাসবিদ অধ্যাপক ড. আজিজুর রহমান (এ. আর.) মল্লিক বিশ্ববিদ্যালয় প্রকল্পের পরিচালক নিযুক্ত হন।</p></div></div>
+              <div class="col-md-6 col-lg-4"><div class="timeline-item-box"><div class="badge bg-warning text-dark mb-1">২৫ সেপ্টেম্বর ও ৯ অক্টোবর ১৯৬৬</div><h6 class="fw-bold text-white mb-1">অধ্যাদেশ জারি ও প্রথম উপাচার্য</h6><p class="small text-white-50 mb-0">২৫ সেপ্টেম্বর চট্টগ্রাম বিশ্ববিদ্যালয় অধ্যাদেশ জারি হয় এবং ৯ অক্টোবর অধ্যাপক এ. আর. মল্লিক প্রথম উপাচার্য হিসেবে দায়িত্ব গ্রহণ করেন।</p></div></div>
+              <div class="col-md-6 col-lg-4"><div class="timeline-item-box" style="border-left-color:#38bdf8;"><div class="badge bg-info text-dark mb-1">১৮ ও ২৮ নভেম্বর ১৯৬৬</div><h6 class="fw-bold text-white mb-1">আনুষ্ঠানিক উদ্বোধন ও একাডেমিক সূচনা</h6><p class="small text-white-50 mb-0">১৮ নভেম্বর আনুষ্ঠানিক উদ্বোধন হয় এবং ২৮ নভেম্বর বাংলা, ইংরেজি, ইতিহাস ও অর্থনীতি—এই চারটি প্রতিষ্ঠাতা বিভাগে ক্লাস শুরু হয়।</p></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-pane fade" id="tabHeritageMuseum">
+          <div class="heritage-glass-box">
+            <div class="row g-4 align-items-center">
+              <div class="col-lg-6">
+                <h4 class="fw-bold text-warning mb-3"><i class="bi bi-journal-bookmark-fill me-2"></i>ইতিহাস বিভাগের জন্ম (১৯৬৬)</h4>
+                <img src="assets/images/founders/prof-abdul-karim-banner.jpg" alt="প্রফেসর আব্দুল করিম" class="img-fluid rounded-4 border border-warning border-opacity-50 mb-3 shadow">
+                <div class="p-3 rounded-4 bg-white bg-opacity-10 border border-warning border-opacity-25">
+                  <div class="small text-warning fw-bold mb-1">প্রতিষ্ঠাকালীন শিক্ষকমণ্ডলী (১৯৬৬):</div>
+                  <ul class="mb-0 text-white small d-flex flex-column gap-1">
+                    <li><strong>অধ্যাপক ড. আবদুল করিম</strong> — প্রথম রিডার ও প্রতিষ্ঠাকালীন বিভাগীয় প্রধান</li>
+                    <li><strong>ড. জাকিউদ্দীন আহমদ</strong> — প্রতিষ্ঠাকালীন শিক্ষক (সিনিয়র লেকচারার)</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="col-lg-6">
+                <h4 class="fw-bold text-warning mb-3"><i class="bi bi-building-columns me-2"></i>ইতিহাস বিভাগ ও চট্টগ্রাম বিশ্ববিদ্যালয় জাদুঘর</h4>
+                <ol class="text-white-50 small d-flex flex-column gap-2 ps-3 mb-3">
+                  <li><strong class="text-white">১৯৬৬ উদ্বোধনী প্রদর্শনী:</strong> বিশ্ববিদ্যালয়ের উদ্বোধন উপলক্ষে ইতিহাস বিভাগের উদ্যোগে <strong class="text-warning">২৪টি প্রাচীন প্রত্নবস্তু</strong> প্রদর্শন করা হয়েছিল।</li>
+                  <li><strong class="text-white">প্রাথমিক দায়িত্ব:</strong> প্রথম উপাচার্য অধ্যাপক এ. আর. মল্লিক জাদুঘর প্রতিষ্ঠার দায়িত্ব ইতিহাস বিভাগের প্রধান ড. আবদুল করিমকে অর্পণ করেন।</li>
+                  <li><strong class="text-white">বিভাগের ভেতরেই সূচনা:</strong> প্রথমদিকে জাদুঘরের যাবতীয় সংগ্রহ ও কার্যক্রম ইতিহাস বিভাগের ভেতরেই পরিচালিত হতো।</li>
+                  <li><strong class="text-white">১৪ জুন ১৯৭৩ আনুষ্ঠানিক যাত্রা:</strong> উপাচার্য অধ্যাপক আবুল ফজলের হাত ধরে চট্টগ্রাম বিশ্ববিদ্যালয় জাদুঘরের প্রাতিষ্ঠানিক যাত্রা শুরু হয়।</li>
+                </ol>
+                <div class="row g-2">
+                  <div class="col-6"><img src="assets/images/carousel/05-cu-museum-facade.jpg" alt="চট্টগ্রাম বিশ্ববিদ্যালয় জাদুঘর" class="img-fluid rounded-3 border border-warning border-opacity-25" style="cursor:pointer;" data-gallery-src="assets/images/carousel/05-cu-museum-facade.jpg" data-gallery-title="চট্টগ্রাম বিশ্ববিদ্যালয় জাদুঘর" data-gallery-desc="ইতিহাস বিভাগের উদ্যোগে সূচিত ঐতিহ্যবাহী চবি জাদুঘর।"></div>
+                  <div class="col-6"><img src="assets/images/carousel/06-cu-museum-gallery.jpg" alt="চবি জাদুঘর গ্যালারি" class="img-fluid rounded-3 border border-warning border-opacity-25" style="cursor:pointer;" data-gallery-src="assets/images/carousel/06-cu-museum-gallery.jpg" data-gallery-title="চবি জাদুঘর প্রত্নতত্ত্ব গ্যালারি" data-gallery-desc="প্রাচীন নিদর্শন ও প্রত্নতাত্ত্বিক সংগ্রহ।"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-pane fade" id="tabHeritageAcademic">
+          <div class="heritage-glass-box">
+            <div class="row g-4 align-items-start">
+              <div class="col-lg-5">
+                <h4 class="fw-bold text-warning mb-3"><i class="bi bi-mortarboard-fill me-2"></i>একাডেমিক বিকাশ ও শিক্ষাক্রম</h4>
+                <div class="d-flex flex-wrap gap-2 mb-4">
+                  <span class="badge bg-warning text-dark fs-6 px-3 py-2">বি.এ. (সম্মান)</span>
+                  <span class="badge bg-info text-dark fs-6 px-3 py-2">এম.এ. (প্রাথমিক)</span>
+                  <span class="badge bg-light text-dark fs-6 px-3 py-2">এম.এ. (শেষ পর্ব)</span>
+                  <span class="badge bg-danger fs-6 px-3 py-2">এম.ফিল ও পিএইচ.ডি</span>
+                </div>
+                <div class="souvenir-book-banner">
+                  <div class="small text-warning fw-bold mb-1"><i class="bi bi-book-fill me-1"></i>হীরক জয়ন্তী স্মারকগ্রন্থ উদ্যোগ</div>
+                  <h5 class="fw-bold text-white mb-2">‘ষাটের ইতিহাস: চট্টগ্রাম বিশ্ববিদ্যালয় ইতিহাস বিভাগের ছয় দশক (১৯৬৬–২০২৬)’</h5>
+                  <p class="small text-white-50 mb-0">প্রতিষ্ঠাতা শিক্ষক, ১৯৬৬ থেকে বর্তমান পর্যন্ত সকল বিভাগীয় সভাপতির তালিকা, প্রথম ব্যাচের তথ্য, মুক্তিযুদ্ধে অবদান, দুর্লভ ছবি ও পুরোনো নথি সংগ্রহে প্রাক্তন শিক্ষার্থীদের আন্তরিক সহযোগিতা কাম্য।</p>
+                </div>
+              </div>
+              <div class="col-lg-7">
+                <h5 class="fw-bold text-warning mb-3"><i class="bi bi-diagram-3-fill me-2"></i>চট্টগ্রাম বিশ্ববিদ্যালয়ের প্রারম্ভিক সম্প্রসারণ (১৯৬৬–১৯৭৪)</h5>
+                <div class="table-responsive rounded-4 overflow-hidden border border-warning border-opacity-25">
+                  <table class="table table-dark table-striped table-hover mb-0 small">
+                    <thead><tr class="text-warning"><th style="width:100px;">সাল</th><th>বিশ্ববিদ্যালয়ের উল্লেখযোগ্য বিভাগ সম্প্রসারণ</th></tr></thead>
+                    <tbody>
+                      <tr class="table-primary text-dark fw-bold"><td>১৯৬৬</td><td>বাংলা, ইংরেজি, ইতিহাস ও অর্থনীতি (৪টি প্রতিষ্ঠাতা বিভাগ)</td></tr>
+                      <tr><td>১৯৬৮</td><td>পদার্থবিজ্ঞান, রসায়ন ও গণিত</td></tr>
+                      <tr><td>১৯৭০</td><td>পরিসংখ্যান, চারুকলা</td></tr>
+                      <tr><td>১৯৭২</td><td>দর্শন</td></tr>
+                      <tr><td>১৯৭৩</td><td>প্রাণিবিদ্যা ও উদ্ভিদবিদ্যা (এবং ১৪ জুন চবি জাদুঘরের আনুষ্ঠানিক যাত্রা)</td></tr>
+                      <tr><td>১৯৭৪</td><td>ইসলামের ইতিহাস ও সংস্কৃতি, ওরিয়েন্টাল ল্যাঙ্গুয়েজ</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. SIMPLE, USER-FRIENDLY & MAXIMUM-SECURITY REGISTRATION FORM -->
+  <section id="registerSection" class="py-5 bg-white">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <span class="section-kicker mb-2"><i class="bi bi-person-plus-fill"></i> সহজ অনলাইন নিবন্ধন ও পেমেন্ট</span>
+        <h2 class="section-title mb-2">অনলাইন নিবন্ধন ফর্ম — ইতিহাস বিভাগ</h2>
+        <p class="text-secondary fs-5">সহজ ফর্ম পূরণ করুন ➔ বিকাশ মার্চেন্ট বা UCB ব্যাংকে ফি জমা দিন ➔ যাচাইয়ের পর অফিশিয়াল অ্যাডমিট কার্ড সংগ্রহ করুন</p>
+      </div>
+
+      <div class="premium-card p-3 p-md-5 mx-auto" style="max-width: 1080px;" data-aos="fade-up">
+
+        <div id="regClosedContainer" class="reg-closed-box d-none">
+          <div class="d-inline-flex align-items-center justify-content-center rounded-circle bg-danger bg-opacity-10 text-danger mb-3" style="width:82px;height:82px;"><i class="bi bi-calendar-x-fill" style="font-size:2.7rem;"></i></div>
+          <h2 class="fw-bold text-danger mb-2">Registration Closed</h2>
+          <p class="fs-5 text-dark mb-3">হীরক জয়ন্তী ও পুনর্মিলনীর (২৯ জানুয়ারি ২০২৭) অনলাইন নিবন্ধনের সময়সীমা <strong>২২ জানুয়ারি ২০২৭ রাত ১১:৫৯ (Asia/Dhaka)</strong> শেষ হয়ে গেছে।</p>
+          <button type="button" class="btn btn-his-royal btn-lg px-4" data-bs-toggle="modal" data-bs-target="#statusLookupModal"><i class="bi bi-person-vcard-fill me-2"></i>অ্যাডমিট কার্ড লগইন</button>
+        </div>
+
+        <div id="regOpenContainer">
+          <div class="unique-phone-notice mb-4 d-flex align-items-start gap-2">
+            <i class="bi bi-shield-lock-fill text-danger fs-4 flex-shrink-0 mt-1"></i>
+            <div class="small">
+              <strong class="text-danger fs-6 d-block">নিরাপত্তা নির্দেশনা: একটি মোবাইল নাম্বার দিয়ে শুধুমাত্র একটি ফর্ম পূরণ করা যাবে।</strong>
+              একই মোবাইল নাম্বার বা TrxID দুবার ব্যবহার করা যাবে না। তবে স্বামী-স্ত্রী বা পরিবারের একাধিক সদস্য একই বিকাশ (Sender) নাম্বার থেকে আলাদা আলাদা পেমেন্ট পাঠাতে পারবেন—শুধু প্রতিবার <strong>Reference</strong> ঘরে সংশ্লিষ্ট অংশগ্রহণকারীর নিজস্ব রেজিস্ট্রেশন মোবাইল নাম্বারটি লিখুন।
+            </div>
+          </div>
+
+          <form id="manualRegForm" enctype="multipart/form-data" novalidate>
+            <input type="hidden" name="csrf_token" id="csrfTokenInput" value="">
+            <input type="hidden" name="payment_method" id="paymentMethodInput" value="bKash">
+
+            <div class="row g-4">
+              <div class="col-lg-8">
+                <h5 class="fw-bold mb-3 pb-2 border-bottom" style="color:#001848;"><i class="bi bi-person-lines-fill text-primary me-2"></i>১. অংশগ্রহণকারীর তথ্য</h5>
+                <div class="row g-3 mb-4">
+                  <div class="col-md-6">
+                    <label for="regFullName" class="form-label">আপনার পূর্ণ নাম (বাংলা বা ইংরেজি) <span class="text-danger">*</span></label>
+                    <input type="text" id="regFullName" name="full_name" class="form-control" placeholder="যেমন: মো. মাহবুবুর রহমান" required>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="regMobile" class="form-label">রেজিস্ট্রেশন মোবাইল নাম্বার (০ বাদে ১০ ডিজিট) <span class="text-danger">*</span></label>
+                    <div class="input-group">
+                      <span class="input-group-text fw-bold bg-primary text-white font-en">+880</span>
+                      <input type="tel" id="regMobile" name="phone" class="form-control font-en fw-bold" placeholder="17XXXXXXXX" maxlength="15" inputmode="numeric" required>
+                    </div>
+                    <div class="form-text small text-secondary"><code>0</code> বাদে ১০ সংখ্যা লিখুন (পেস্ট করলে অটো ঠিক হবে)। ১ নাম্বার = ১ ফর্ম।</div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="regCategory" class="form-label">অংশগ্রহণকারীর ক্যাটাগরি <span class="text-danger">*</span></label>
+                    <select id="regCategory" name="category" class="form-select" required>
+                      <option value="alumni">প্রাক্তন শিক্ষার্থী (Alumni) — ৳ ১,০০০</option>
+                      <option value="student">বর্তমান শিক্ষার্থী (Current Students) — ৳ ৫০০</option>
+                      <option value="faculty">শিক্ষক ও কর্মকর্তা (Faculty) — ৳ ১,০০০</option>
+                    </select>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="regSession" class="form-label">শিক্ষাবর্ষ / সেশন <span id="sessionReqStar" class="text-danger">*</span></label>
+                    <select id="regSession" name="session_year" class="form-select font-en" required></select>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="regBatch" class="form-label">ব্যাচ (১ম থেকে ৬৩তম) <span id="batchReqStar" class="text-danger">*</span></label>
+                    <select id="regBatch" name="batch" class="form-select" required></select>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="regRoll" class="form-label">রোল নাম্বার <span class="badge bg-light text-secondary border fw-normal">ঐচ্ছিক</span></label>
+                    <input type="text" id="regRoll" name="roll_number" class="form-control font-en" placeholder="মনে থাকলে লিখুন (না থাকলে খালি রাখুন)">
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="regHall" class="form-label">আবাসিক হল <span id="hallReqStar" class="text-danger">*</span></label>
+                    <select id="regHall" name="hall" class="form-select" required>
+                      <option value="">আবাসিক হল নির্বাচন করুন...</option>
+                      <option>আলাওল হল</option><option>এ. এফ. রহমান হল</option><option>শাহজালাল হল</option>
+                      <option>সোহরাওয়ার্দী হল</option><option>শাহ আমানত হল</option><option>শহীদ আব্দুর রব হল</option>
+                      <option>মাস্টারদা সূর্য সেন হল</option><option>শামসুন নাহার হল</option><option>প্রীতিলতা হল</option>
+                      <option>দেশনেত্রী বেগম খালেদা জিয়া হল</option><option>জননেত্রী শেখ হাসিনা হল</option>
+                      <option>অতীশ দীপঙ্কর শ্রীজ্ঞান হল</option><option>অনাবাসিক (Non-Resident)</option>
+                    </select>
+                  </div>
+
+                  <div class="col-md-3">
+                    <label for="regBlood" class="form-label">রক্তের গ্রুপ</label>
+                    <select id="regBlood" name="blood_group" class="form-select font-en"><option>A+</option><option>A-</option><option>B+</option><option>B-</option><option selected>O+</option><option>O-</option><option>AB+</option><option>AB-</option></select>
+                  </div>
+                  <div class="col-md-3">
+                    <label for="regTshirt" class="form-label">টি-শার্ট সাইজ <span class="text-danger">*</span></label>
+                    <select id="regTshirt" name="tshirt_size" class="form-select font-en" required><option value="S">S</option><option value="M">M</option><option value="L" selected>L</option><option value="XL">XL</option><option value="XXL">XXL</option></select>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="regOccupation" class="form-label">পেশা / কর্মস্থল <span class="badge bg-light text-secondary border fw-normal">ঐচ্ছিক</span></label>
+                    <input type="text" id="regOccupation" name="occupation" class="form-control" placeholder="যেমন: শিক্ষক / ব্যাংকার / সরকারি চাকরি">
+                  </div>
+                  <div class="col-md-6">
+                    <label for="regEmail" class="form-label">ইমেইল ঠিকানা <span class="badge bg-light text-secondary border fw-normal">ঐচ্ছিক</span></label>
+                    <input type="email" id="regEmail" name="email" class="form-control font-en" placeholder="থাকলে দিন (name@example.com)">
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="regSpouseSelect" class="form-label">স্পাউস (৳ ১,০০০)</label>
+                    <select id="regSpouseSelect" name="has_spouse" class="form-select"><option value="0" selected>স্পাউস যুক্ত করবেন না (৳ ০)</option><option value="1">হ্যাঁ, স্পাউস যুক্ত করবেন (+৳ ১,০০০)</option></select>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="regChildrenCount" class="form-label">সন্তান সংখ্যা (প্রতিজন ৳ ৫০০)</label>
+                    <select id="regChildrenCount" name="children_count" class="form-select"><option value="0" selected>সন্তান নেই (০)</option><option value="1">১ জন সন্তান (+৳ ৫০০)</option><option value="2">২ জন সন্তান (+৳ ১,০০০)</option><option value="3">৩ জন সন্তান (+৳ ১,৫০০)</option><option value="4">৪ জন সন্তান (+৳ ২,০০০)</option><option value="5">৫ জন সন্তান (+৳ ২,৫০০)</option></select>
+                  </div>
+                  <div class="col-12 d-none" id="spouseNameWrapper"><label for="regSpouseName" class="form-label">স্পাউসের পূর্ণ নাম <span class="text-danger">*</span></label><input type="text" id="regSpouseName" name="spouse_name" class="form-control" placeholder="স্পাউসের পূর্ণ নাম লিখুন"></div>
+                  <div class="col-12" id="childrenNamesContainer"></div>
+                </div>
+
+                <!-- 2. MANUAL PAYMENT -->
+                <h5 class="fw-bold mb-3 pb-2 border-bottom" style="color:#8b1822;">
+                  <i class="bi bi-wallet2 me-2"></i>২. পেমেন্ট তথ্য (bKash Merchant অথবা UCB ব্যাংক)
+                </h5>
+
+                <div class="row g-3 mb-3">
+                  <div class="col-6">
+                    <div class="manual-pay-card active" data-method="bKash">
+                      <div class="fw-bold fs-5" style="color:#e2136e;"><i class="bi bi-phone-fill me-1"></i>bKash Merchant</div>
+                      <div class="small text-muted">বিকাশ Make Payment</div>
+                    </div>
+                  </div>
+                  <div class="col-6">
+                    <div class="manual-pay-card" data-method="Bank">
+                      <div class="fw-bold fs-5" style="color:#003974;"><i class="bi bi-bank2 me-1"></i>UCB Bank Account</div>
+                      <div class="small text-muted">OR Nizam Road Branch</div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="manual-account-box mb-3">
+                  <div class="small fw-bold text-primary mb-1">প্রথমে মোট <span id="manualPayAmountHint" class="text-danger fs-6 font-en">৳ 1,000</span> নিচের অ্যাকাউন্টে জমা দিয়ে তথ্য দিন:</div>
+                  <div id="manualAccountDetailsBox"></div>
+                </div>
+
+                <div id="bkashReferenceBox" class="bkash-ref-callout mb-3">
+                  <div class="d-flex flex-wrap align-items-center justify-content-between gap-2">
+                    <div>
+                      <div class="small fw-bold" style="color:#e2136e;"><i class="bi bi-bookmark-check-fill me-1"></i>বিকাশ Reference ঘরে অবশ্যই আপনার রেজিস্ট্রেশন মোবাইল নাম্বারটি দিন:</div>
+                      <div class="fs-5 fw-bold font-en text-dark my-1" id="liveBkashRefNumber">আগে উপরের ঘরে আপনার মোবাইল নাম্বার লিখুন</div>
+                      <div class="small text-secondary">অটো-ভেরিফিকেশনের জন্য শেষ ৯ ডিজিট (<strong class="font-en text-dark" id="liveBkashRefLast9">---------</strong>) মিলিয়ে অনুমোদন করা হবে। ভুলে Reference না দিলেও সঠিক <strong>TrxID</strong> দিলে অ্যাডমিন ম্যানুয়াল টিক-মার্ক দেবেন।</div>
+                    </div>
+                    <button type="button" id="copyMyRefPhoneBtn" class="btn btn-sm text-white fw-bold rounded-3 px-3 d-none" style="background:#e2136e;" data-copy-text="">
+                      <i class="bi bi-clipboard-check me-1"></i>Reference কপি
+                    </button>
+                  </div>
+                </div>
+
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label id="senderNumberLabel" for="regSenderNumber" class="form-label">যে bKash নাম্বার থেকে পেমেন্ট করেছেন (Sender Number) <span class="text-danger">*</span></label>
+                    <input type="text" id="regSenderNumber" name="sender_number" class="form-control font-en" placeholder="017XXXXXXXX বা ব্যাংক অ্যাকাউন্ট" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label id="trxIdLabel" for="regTrxId" class="form-label">বিকাশ ট্রানজেকশন আইডি — bKash TrxID (একবারই ব্যবহারযোগ্য) <span class="text-danger">*</span></label>
+                    <input type="text" id="regTrxId" name="trx_id" class="form-control font-en text-uppercase" placeholder="যেমন: BKH9X4M2Q8 বা Slip No" required>
+                  </div>
+
+                  <div class="col-12">
+                    <label class="form-label">পেমেন্ট রিসিট / স্ক্রিনশট আপলোড <span class="text-danger">*</span></label>
+                    <div id="regReceiptDropzone" class="receipt-dropzone d-flex flex-wrap align-items-center justify-content-between gap-2">
+                      <input type="file" id="regReceiptInput" name="receipt" accept="image/jpeg,image/png,image/webp,application/pdf" class="d-none">
+                      <div class="d-flex align-items-center gap-2">
+                        <i class="bi bi-receipt-cutoff fs-2 text-primary"></i>
+                        <div><div class="fw-bold small text-dark">বিকাশ পেমেন্ট স্ক্রিনশট অথবা UCB ব্যাংক ডিপোজিট স্লিপ আপলোড করুন</div><div class="text-muted" style="font-size:0.8rem;">JPG, PNG, WebP অথবা PDF (সর্বোচ্চ ৫ MB)</div></div>
+                      </div>
+                      <span class="btn btn-sm btn-outline-primary fw-bold rounded-3">ফাইল নির্বাচন করুন</span>
+                    </div>
+                    <div id="regReceiptError" class="small text-danger fw-bold mt-1 d-none"><i class="bi bi-exclamation-circle-fill me-1"></i>পেমেন্ট রিসিট আপলোড করা বাধ্যতামূলক!</div>
+                    <div id="regReceiptPreviewWrap" class="mt-2 d-none"></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Right Column: Passport Photo & Live Fee Calculator -->
+              <div class="col-lg-4 d-flex flex-column gap-3">
+                <div class="photo-dropzone" id="regPhotoDropzone">
+                  <input type="file" id="regPhotoInput" name="photo" accept="image/jpeg,image/png,image/webp" class="d-none">
+                  <div class="d-flex justify-content-center mb-2"><span class="badge bg-danger rounded-pill px-3 py-1">পাসপোর্ট ছবি বাধ্যতামূলক *</span></div>
+                  <div class="passport-preview-box mb-3">
+                    <img id="regPhotoPreview" src="" alt="Passport Preview" class="d-none">
+                    <div id="regPhotoPlaceholder" class="text-center p-2"><i class="bi bi-person-bounding-box fs-1 text-secondary d-block mb-1"></i><small class="fw-bold">পাসপোর্ট ছবি</small></div>
+                  </div>
+                  <div class="fw-bold text-primary mb-1"><i class="bi bi-camera-fill me-1"></i>আপনার ছবি আপলোড করুন</div>
+                  <div class="small text-muted">JPG / PNG / WebP (সর্বোচ্চ ৫ MB)</div>
+                  <div id="regPhotoError" class="small text-danger fw-bold mt-2 d-none"><i class="bi bi-exclamation-circle-fill me-1"></i>আগে পাসপোর্ট ছবি যুক্ত করুন!</div>
+                </div>
+
+                <div class="p-3 rounded-4 text-white" style="background:linear-gradient(135deg,#001848,#003974);">
+                  <div class="small text-warning fw-bold mb-2"><i class="bi bi-calculator-fill me-1"></i>মোট নিবন্ধন ফি হিসাব</div>
+                  <div class="d-flex justify-content-between small mb-1"><span>মূল নিবন্ধন ফি:</span><strong id="feeSummaryBase" class="font-en">৳ 1,000</strong></div>
+                  <div class="d-flex justify-content-between small mb-1"><span>স্পাউস ফি:</span><strong id="feeSummarySpouse" class="font-en">৳ 0</strong></div>
+                  <div class="d-flex justify-content-between small mb-2"><span>সন্তান ফি:</span><strong id="feeSummaryChildren" class="font-en">0 জন × ৳ 500 = ৳ 0</strong></div>
+                  <div class="border-top border-white border-opacity-25 pt-2 d-flex justify-content-between align-items-center">
+                    <span class="fw-bold">সর্বমোট পরিশোধযোগ্য:</span>
+                    <span id="feeSummaryTotal" class="fs-4 fw-bold text-warning font-en">৳ 1,000</span>
+                  </div>
+                </div>
+
+                <div class="p-3 rounded-4 bg-light border small text-secondary">
+                  <div class="fw-bold text-dark mb-1"><i class="bi bi-person-vcard-fill text-primary me-1"></i>অ্যাডমিট কার্ড কীভাবে পাবেন?</div>
+                  নিবন্ধন জমা দেওয়ার পর অ্যাডমিন আপনার পেমেন্ট যাচাই করবেন। যাচাই সম্পন্ন হলে যেকোনো সময় <strong>"অ্যাডমিট কার্ড লগইন"</strong> বাটনে আপনার মোবাইল নাম্বার ও TrxID দিয়ে লগইন করে অফিশিয়াল A4 অ্যাডমিট কার্ড ডাউনলোড করতে পারবেন।
+                </div>
+              </div>
+            </div>
+
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mt-4 pt-3 border-top">
+              <div class="small text-secondary"><i class="bi bi-shield-check text-success me-1"></i>আপনার তথ্য ও পেমেন্ট রিসিট সম্পূর্ণ সুরক্ষিতভাবে সংরক্ষিত হবে।</div>
+              <button type="submit" id="regSubmitBtn" class="btn btn-his-gold btn-lg px-5"><i class="bi bi-check-circle-fill me-2"></i>নিবন্ধন ও পেমেন্ট তথ্য জমা দিন</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. PARTICIPANT DASHBOARD: ADMIT CARD LOCKED UNTIL APPROVED + INSTANT MONEY RECEIPT -->
+  <section id="alumniDashboardSection" class="py-5 d-none" style="background:#eef2f6;">
+    <div class="container">
+      <div class="dashboard-hero mb-4 shadow-lg">
+        <div class="d-flex flex-wrap align-items-center justify-content-between gap-3">
+          <div class="d-flex align-items-center gap-3">
+            <img id="dashUserAvatar" src="assets/images/history-jubilee-logo.png" alt="Avatar" class="rounded-4 border border-3 border-warning bg-white" style="width:72px;height:86px;object-fit:cover;">
+            <div>
+              <div id="dashStatusBadgeWrap" class="mb-1"></div>
+              <h3 id="dashUserName" class="fw-bold mb-0">অংশগ্রহণকারীর নাম</h3>
+              <div id="dashUserSub" class="text-white-50 small">ইতিহাস বিভাগ • সেশন • আইডি</div>
+            </div>
+          </div>
+          <span id="dashTrxBadge" class="badge bg-white text-dark px-3 py-2 rounded-3 font-en fs-6">PAID</span>
+        </div>
+      </div>
+
+      <ul class="nav nav-pills gap-2 mb-4 bg-white p-2 rounded-4 shadow-sm d-inline-flex flex-wrap" role="tablist">
+        <li class="nav-item"><button class="nav-link active fw-bold rounded-3 px-4" data-bs-toggle="pill" data-bs-target="#paneAdmitCard" type="button"><i class="bi bi-person-vcard-fill me-1"></i>অফিশিয়াল অ্যাডমিট কার্ড (A4)</button></li>
+        <li class="nav-item"><button class="nav-link fw-bold rounded-3 px-4" data-bs-toggle="pill" data-bs-target="#paneMoneyReceipt" type="button"><i class="bi bi-receipt-cutoff me-1"></i>মানি রিসিপ্ট / জমার প্রমাণ (A4)</button></li>
+      </ul>
+
+      <div class="tab-content">
+        <div class="tab-pane fade show active" id="paneAdmitCard">
+          <!-- Locked Notice while Pending / Rejected -->
+          <div id="admitLockedNotice" class="bg-white p-4 p-md-5 rounded-4 shadow-sm text-center border border-warning">
+            <div class="d-inline-flex align-items-center justify-content-center rounded-circle bg-warning bg-opacity-25 text-warning-emphasis mb-3" style="width:76px;height:76px;">
+              <i class="bi bi-shield-lock-fill fs-1"></i>
+            </div>
+            <h4 class="fw-bold mb-2" style="color:#001848;">পেমেন্ট যাচাইয়ের পর অফিশিয়াল অ্যাডমিট কার্ড আনলক হবে</h4>
+            <p id="admitLockedText" class="text-secondary mx-auto mb-0" style="max-width:650px;"></p>
+          </div>
+
+          <!-- Unlocked Official A4 Admit Card (ONLY when Admin Approved!) -->
+          <div id="admitUnlockedWrap" class="d-none">
+            <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 bg-white p-3 rounded-4 shadow-sm mb-3">
+              <h5 class="fw-bold mb-0 text-success"><i class="bi bi-patch-check-fill me-1"></i>অফিশিয়াল অ্যাডমিট কার্ড (A4 — ভেরিফায়েড)</h5>
+              <div class="d-flex flex-wrap gap-2">
+                <button type="button" id="btnDownloadAdmitPdf" class="btn btn-his-maroon px-4 py-2"><i class="bi bi-file-earmark-pdf-fill me-1"></i>A4 PDF ডাউনলোড</button>
+                <button type="button" id="btnPrintAdmitA4" class="btn btn-dark fw-bold rounded-3 px-4 py-2"><i class="bi bi-printer-fill me-1"></i>A4 প্রিন্ট</button>
+              </div>
+            </div>
+            <div class="a4-viewport-scroll"><div id="a4AdmitSheet" class="a4-sheet"></div></div>
+          </div>
+        </div>
+
+        <div class="tab-pane fade" id="paneMoneyReceipt">
+          <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 bg-white p-3 rounded-4 shadow-sm mb-3">
+            <h5 class="fw-bold mb-0">নিবন্ধন ও পেমেন্ট মানি রিসিপ্ট (A4)</h5>
+            <div class="d-flex flex-wrap gap-2">
+              <button type="button" id="btnDownloadReceiptPdf" class="btn btn-his-maroon px-4 py-2"><i class="bi bi-file-earmark-pdf-fill me-1"></i>রিসিপ্ট A4 PDF</button>
+              <button type="button" id="btnPrintReceiptA4" class="btn btn-dark fw-bold rounded-3 px-4 py-2"><i class="bi bi-printer-fill me-1"></i>প্রিন্ট করুন</button>
+            </div>
+          </div>
+          <div class="a4-viewport-scroll"><div id="a4ReceiptSheet" class="a4-sheet"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. FAQ -->
+  <section id="faqSection" class="py-5 border-top">
+    <div class="container" style="max-width:860px;">
+      <div class="text-center mb-4" data-aos="fade-up">
+        <span class="section-kicker mb-2"><i class="bi bi-question-circle-fill"></i> সাধারণ জিজ্ঞাসা</span>
+        <h2 class="section-title">প্রয়োজনীয় প্রশ্নের উত্তর</h2>
+      </div>
+      <div class="accordion accordion-flush shadow-sm rounded-4 overflow-hidden border bg-white" id="hisFaqAccordion" data-aos="fade-up">
+        <div class="accordion-item">
+          <h2 class="accordion-header"><button class="accordion-button fw-bold fs-5" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">১. অ্যাডমিট কার্ড কীভাবে লগইন করে বের করব?</button></h2>
+          <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#hisFaqAccordion"><div class="accordion-body text-secondary">পাসওয়ার্ড মনে রাখার কোনো ঝামেলা নেই। উপরের <strong>"অ্যাডমিট কার্ড লগইন"</strong> বাটনে ক্লিক করে আপনার নিবন্ধিত মোবাইল নাম্বার এবং বিকাশ TrxID (অথবা Reg ID) দিলেই স্ট্যাটাস দেখতে পারবেন এবং অ্যাডমিন অনুমোদনের পর A4 অ্যাডমিট কার্ড ডাউনলোড করতে পারবেন।</div></div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header"><button class="accordion-button collapsed fw-bold fs-5" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">২. একটি মোবাইল নাম্বার দিয়ে কি একাধিক ফর্ম পূরণ করা যাবে?</button></h2>
+          <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#hisFaqAccordion"><div class="accordion-body text-secondary">না, একটি রেজিস্ট্রেশন মোবাইল নাম্বার দিয়ে শুধুমাত্র একটি ফর্ম পূরণ করা যাবে। তবে একই বিকাশ (Sender) নাম্বার থেকে স্বামী-স্ত্রী বা পরিবারের একাধিক সদস্যের জন্য আলাদা পেমেন্ট পাঠানো যাবে—শুধু প্রতিবার Reference ঘরে সংশ্লিষ্ট সদস্যের রেজিস্ট্রেশন মোবাইল নাম্বারটি লিখতে হবে।</div></div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header"><button class="accordion-button collapsed fw-bold fs-5" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">৩. বিকাশে Reference ঘরে মোবাইল নাম্বার দিতে ভুলে গেলে কী করব?</button></h2>
+          <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#hisFaqAccordion"><div class="accordion-body text-secondary">কোনো চিন্তা নেই। ফর্মে আপনার সঠিক বিকাশ TrxID ও পেমেন্ট স্ক্রিনশট আপলোড করুন—অ্যাডমিন প্যানেল থেকে TrxID মিলিয়ে ম্যানুয়াল টিক-মার্ক দিয়ে আপনার নিবন্ধন অনুমোদন করে দেওয়া হবে।</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11. FOOTER -->
+  <footer class="his-footer pt-5 pb-4">
+    <div class="container">
+      <div class="row g-4 pb-4 border-bottom border-secondary border-opacity-25">
+        <div class="col-lg-4">
+          <div class="d-flex align-items-center gap-2 mb-3">
+            <span class="his-logo-box"><img src="assets/images/history-jubilee-logo.png" alt="Logo"></span>
+            <div>
+              <h5 class="fw-bold text-white mb-0">ইতিহাস বিভাগ, চট্টগ্রাম বিশ্ববিদ্যালয়</h5>
+              <small class="text-warning">৬০তম হীরক জয়ন্তী ও পুনর্মিলনী (১৯৬৬–২০২৬)</small>
+            </div>
+          </div>
+          <p class="small text-white-50 mb-2">ইতিহাস বিভাগ, কলা ও মানববিদ্যা অনুষদ, চট্টগ্রাম বিশ্ববিদ্যালয়, হাটহাজারী, চট্টগ্রাম-৪৩৩১, বাংলাদেশ।</p>
+          <div class="small"><i class="bi bi-envelope-fill text-warning me-2"></i><a href="mailto:history60@cu.ac.bd" class="text-white text-decoration-none font-en">history60@cu.ac.bd</a></div>
+        </div>
+
+        <div class="col-lg-3">
+          <h6 class="fw-bold text-white mb-3">দ্রুত লিংক</h6>
+          <ul class="list-unstyled d-flex flex-column gap-2 small">
+            <li><a href="#cinemaCarouselSection" class="text-white-50 text-decoration-none">ঐতিহ্য স্লাইডার</a></li>
+            <li><a href="#plansSection" class="text-white-50 text-decoration-none">নিবন্ধন ফি</a></li>
+            <li><a href="#scheduleSection" class="text-white-50 text-decoration-none">অনুষ্ঠানক্রম</a></li>
+            <li><a href="#heritageSection" class="text-white-50 text-decoration-none">৬০ বছরের ইতিহাস</a></li>
+            <li><a href="admin/login.php" class="text-warning text-decoration-none fw-bold"><i class="bi bi-shield-lock me-1"></i>অ্যাডমিন লগইন</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-5">
+          <div class="dev-footer-card">
+            <div class="d-flex align-items-center justify-content-between mb-2">
+              <span class="badge bg-warning text-dark fw-bold rounded-pill px-3">DESIGN &amp; DEVELOPMENT</span>
+              <i class="bi bi-code-slash text-warning fs-5"></i>
+            </div>
+            <h5 class="fw-bold text-white mb-1">Developed by Rasel Kanti Rony</h5>
+            <p class="small text-white-50 mb-3">Web Developer, Front-End, PHP/MySQL &amp; WordPress Specialist • Custom Event Portals &amp; Secure Admin Dashboards.</p>
+            <a href="https://raselkantirony-coder.github.io/my-portfolio/" target="_blank" rel="noopener noreferrer" class="btn btn-his-gold btn-sm px-3 py-2"><i class="bi bi-globe2 me-1"></i>View Developer Portfolio</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 pt-3 small text-white-50">
+        <div>Copyright &copy; 2026–2027, Department of History, University of Chittagong. All Rights Reserved.</div>
+        <div>Crafted with Bootstrap 5, PHP &amp; MySQL by <a href="https://raselkantirony-coder.github.io/my-portfolio/" target="_blank" rel="noopener noreferrer" class="text-warning fw-bold text-decoration-none">Rasel Kanti Rony</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL: PARTICIPANT ADMIT CARD LOGIN -->
+  <div class="modal fade" id="statusLookupModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content border-0 rounded-4 shadow-lg overflow-hidden">
+        <div class="modal-header text-white border-0" style="background:linear-gradient(135deg,#001848,#003974);">
+          <div><h5 class="modal-title fw-bold mb-0"><i class="bi bi-person-vcard-fill text-warning me-2"></i>অ্যাডমিট কার্ড ও স্ট্যাটাস লগইন</h5><small class="text-white-50">আপনার নিবন্ধিত মোবাইল নাম্বার ও TrxID (অথবা Reg ID) দিন</small></div>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body p-4">
+          <form id="statusLookupForm">
+            <div class="mb-3"><label class="form-label">নিবন্ধিত মোবাইল নাম্বার</label><input type="tel" name="phone" class="form-control font-en" placeholder="017XXXXXXXX বা 17XXXXXXXX" required></div>
+            <div class="mb-3"><label class="form-label">TrxID অথবা Registration ID</label><input type="text" name="reference" class="form-control font-en text-uppercase" placeholder="যেমন: BKH8M4K9Q2 বা HIS60-2027-..." required></div>
+            <button type="submit" class="btn btn-his-royal w-100 py-2">লগইন করুন ও অ্যাডমিট কার্ড দেখুন</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: FULLSCREEN LIGHTBOX -->
+  <div class="modal fade" id="galleryLightboxModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+      <div class="modal-content bg-dark text-white border border-warning border-opacity-50 rounded-4 overflow-hidden">
+        <div class="modal-header border-secondary border-opacity-25"><h5 id="lightboxTitle" class="modal-title fw-bold text-warning">৬০ বছরের ঐতিহ্য গ্যালারি</h5><button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button></div>
+        <div class="modal-body p-0 text-center bg-black"><img id="lightboxImg" src="" alt="Preview" class="img-fluid w-100" style="max-height:76vh;object-fit:contain;"></div>
+        <div class="modal-footer border-secondary border-opacity-25 justify-content-start"><p id="lightboxDesc" class="mb-0 text-white-50"></p></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
